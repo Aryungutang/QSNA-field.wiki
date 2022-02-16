@@ -522,6 +522,26 @@ Then, we need to reduce anonymous
 
 Come back to stage **Cleaning from anonymous**
 
+After cleaning from anonymous, save network _Cite_reduced.net_
+
+```
+8. C:\Users\Admin\Desktop\Rabota\QSNA\bibliodata\Cite_reduced.net (70573)
+==============================================================================
+Number of vertices (n): 70573
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                302978              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00006083
+Density2 [no loops allowed] = 0.00006083
+Average Degree = 8.58622986
+```
+
 
 
 
