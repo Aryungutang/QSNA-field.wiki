@@ -421,7 +421,106 @@ Standard deviation:                       3.8700
 ```
 
 ## Network boundary problem
+Again _Cite.net_
 
+Partition - indegree
+
+```
+6. Input Degree Partition of N4 (728638)
+==============================================================================
+Dimension: 728638
+The lowest value:     0
+The highest value: 2569
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     17580    2.4127     17580    2.4127 HUSSEN_S(0):1974561
+         1    587755   80.6649    605335   83.0776 CAREY_J(2018)32:191
+         2     72803    9.9917    678138   93.0693 FONNER_V(2014)9:0087527
+         3     22528    3.0918    700666   96.1611 MATTHEWS_D(2016)20:7
+         4      9797    1.3446    710463   97.5056 CHEN_X(2009)24:306
+         5      5203    0.7141    715666   98.2197 KRAUSE_N(1990)30:37
+         6      3131    0.4297    718797   98.6494 ARNOLD_E(2014)16:710
+         7      2137    0.2933    720934   98.9427 MURRILL_C(2008)98:1074
+         8      1427    0.1958    722361   99.1385 CAMPBELL_C(2013)25:S114
+         9      1053    0.1445    723414   99.2830 KUBICEK_K(2013)17:1524
+        10       781    0.1072    724195   99.3902 LIEBERMA_E(2005)99:435
+```
+
+We want to have the dataset with 2 and more citation of the paper
+
+Treshhold = 2
+
+Partition - Binarize partition [3-*]
+
+```
+7. Binarized C6 [3-*] (728638)
+==============================================================================
+Dimension: 728638
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    678138   93.0693    678138   93.0693 CAREY_J(2018)32:191
+         1     50500    6.9307    728638  100.0000 ARNOLD_E(2014)16:710
+ ----------------------------------------------------------------
+       Sum    728638  100.0000
+```
+
+We want to have the dataset with hits and with 2 and more citation of the paper
+
+So, we combine two partitions - DC.clu and binarized
+
+* Partition 1 - DC.clu
+* Partition 2 - Binarized [3-*]
+
+Partitions - Max(First, Second)
+
+So, we have 71318 nodes, which we want   
+
+```
+8. Max of C1 and C7 (728638)
+==============================================================================
+Dimension: 728638
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    657320   90.2121    657320   90.2121 CAREY_J(2018)32:191
+         1     71318    9.7879    728638  100.0000 ARNOLD_E(2014)16:710
+ ----------------------------------------------------------------
+       Sum    728638  100.0000
+```
+Extract subnetwork [1]
+
+```
+7. Extracting N4 according to C8 [1] (71318)
+==============================================================================
+Number of vertices (n): 71318
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                318060              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00006253
+Density2 [no loops allowed] = 0.00006253
+Average Degree = 8.91948737
+```
+Then, we need to reduce anonymous
+
+Come back to stage **Cleaning from anonymous**
 
 
 
