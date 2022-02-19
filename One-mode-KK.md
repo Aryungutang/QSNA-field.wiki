@@ -101,8 +101,73 @@ Average Degree = 320.77407224
 ```
 Save _KK.net_
 
+## Normalized network
 
+If some works have many keywords, some have less, we should normalize network
 
+Open WK_reduced.net
+```
+Info on 2-Mode Network 12. C:\Users\Admin\Desktop\Rabota\QSNA\bibliodata\WK_reduced.net [2-Mode] (42033)
+==============================================================================
+Number of vertices (n): 42033
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                428459              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                 64              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=21823, Cols=20210
+Density [2-Mode] = 0.00097147
+Average Degree = 20.38679133
+```
+21823 - hits
+20210 - key words
+
+Play macro norm2.mcr (21823)
+
+```
+Info on 2-Mode Network 13. Normalized network N (42033)
+==============================================================================
+Number of vertices (n): 42033
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1         428459              0
+----------------------------------------------------------
+Total number of lines                428459              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                 64              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=21823, Cols=20210
+Density [2-Mode] = 0.00097147
+Average Degree = 20.38679133
+```
+Transpose 2-mode network and multiply 
+```
+15. Multiplying N14 * N13 [1-Mode] (20210)
+==============================================================================
+Number of vertices (n): 20210
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1        3261632              0
+----------------------------------------------------------
+Total number of lines               3261632              0
+----------------------------------------------------------
+Number of loops                       20210              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00798550
+Average Degree = 322.77407224
+```
+Save as _KK_norm.net_
 
 
