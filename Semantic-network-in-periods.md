@@ -49,7 +49,8 @@ Frequency distribution of cluster values:
  ---------------------------------------------------------------- 
        Sum    728638  100.0000
 ```
-Operation - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)
+Partitions - Extract subpartition (second from first)
+Year.clu from DC.clu
 
 ```
 ============================================================================== 
